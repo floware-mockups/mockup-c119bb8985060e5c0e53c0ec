@@ -1,0 +1,190 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi per aula, quantità e stato di conservazione.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Schede di inventario organizzate per categoria e aula.",
+      "metrics": [
+        {
+          "label": "Tipologie inventariate",
+          "value": "8"
+        },
+        {
+          "label": "Arredi in buono stato",
+          "value": "5"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Aula Lumo 1",
+          "Sedia impilabile",
+          "24",
+          "Buono"
+        ],
+        [
+          "Tavoli",
+          "Aula Lumo 1",
+          "Tavolo doppio",
+          "12",
+          "Buono"
+        ],
+        [
+          "Lavagne",
+          "Aula Lumo 1",
+          "Lavagna magnetica",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "Sedute",
+          "Aula Vela 2",
+          "Sedia impilabile",
+          "22",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Vela 2",
+          "Armadio basso",
+          "2",
+          "Da riparare"
+        ],
+        [
+          "Tavoli",
+          "Aula Nubi 3",
+          "Tavolo doppio",
+          "11",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Aula Nubi 3",
+          "Sedia impilabile",
+          "23",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Lumo 1",
+          "Armadio alto",
+          "1",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "riepilogo-per-stato",
+      "title": "Riepilogo per stato",
+      "description": "Elenco degli arredi da controllare o mantenere, suddivisi per aula.",
+      "metrics": [
+        {
+          "label": "Buono",
+          "value": "5"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Da riparare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Aula Lumo 1",
+          "Sedia impilabile",
+          "24",
+          "Buono"
+        ],
+        [
+          "Tavoli",
+          "Aula Lumo 1",
+          "Tavolo doppio",
+          "12",
+          "Buono"
+        ],
+        [
+          "Lavagne",
+          "Aula Lumo 1",
+          "Lavagna magnetica",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "Sedute",
+          "Aula Vela 2",
+          "Sedia impilabile",
+          "22",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Vela 2",
+          "Armadio basso",
+          "2",
+          "Da riparare"
+        ],
+        [
+          "Tavoli",
+          "Aula Nubi 3",
+          "Tavolo doppio",
+          "11",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Aula Nubi 3",
+          "Sedia impilabile",
+          "23",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Lumo 1",
+          "Armadio alto",
+          "1",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
